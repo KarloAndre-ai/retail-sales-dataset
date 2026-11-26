@@ -1,6 +1,7 @@
 Questions explored:
 
 1. What product category made the most revenue?
+    The category based on the data was Electronics with $156,905. Clothing had $155,580 and Beauty had $143,515
 2. Which product category sold the most units?
 3. Which product category had the most transactions?
 4. What month had the highest sales?

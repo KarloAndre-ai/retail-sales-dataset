@@ -28,3 +28,12 @@ print("duplicate records in the dataset:", df.duplicated().sum())
 
 #convert date to datetime formet
 df['Date'] = pd.to_datetime(df["Date"], format='%Y-%m-%d')
+
+
+#question 1: revenue by product category
+revenue_by_category = df.groupby('Product Category')['Total Amount'].sum().sort_values(ascending=False)
+print("Revenue by Product Category: \n", revenue_by_category)
+
+#question 2: units sold by product category
+units_sold_by_category = df.groupby('Product Category')['Quantity'].sum().sort_values(ascending=False)
+print("Units sold by Product Category: \n", units_sold_by_category)
