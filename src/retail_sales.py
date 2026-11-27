@@ -37,3 +37,7 @@ print("Revenue by Product Category: \n", revenue_by_category)
 #question 2: units sold by product category
 units_sold_by_category = df.groupby('Product Category')['Quantity'].sum().sort_values(ascending=False)
 print("Units sold by Product Category: \n", units_sold_by_category)
+
+#question 3: which product category has the most transactions?
+most_transactions_category = df['Product Category'].value_counts().idxmax()
+print("product category with the most transactions:", most_transactions_category)

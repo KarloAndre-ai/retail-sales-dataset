@@ -5,6 +5,7 @@ Questions explored:
 2. Which product category sold the most units?
     Total units sold was 2,514 and clothing was the most units sold with 894 accounting for 35% of all sold. Electronics had 849 units sold and accounting for 33.77% and lastly, Beauty with 771 units sold (30.67%).
 3. Which product category had the most transactions?
+
 4. What month had the highest sales?
 5. What is the average order value?
 6. Which category has the highest average price?
