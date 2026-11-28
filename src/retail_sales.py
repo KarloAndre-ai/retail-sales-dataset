@@ -52,3 +52,7 @@ print("following months with highest revenue: \n", following_months)
 #question 5: what is the average order value?
 avg_order = df['Total Amount'].mean()
 print("average order value:", avg_order)
+
+#question 6: which category has the highest average price?
+avg_price_per_category = df.groupby('Product Category')['Price per Unit'].mean().sort_values(ascending=False)
+print("category with the highest average price: \n", avg_price_per_category)

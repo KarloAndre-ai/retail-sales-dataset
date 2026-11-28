@@ -11,6 +11,7 @@ Questions explored:
 5. What is the average order value?
     Based on total sales, the average order value was $456.00 per transaction. This establishes a baseline for customer spending behavior and provides an opportunity to investigate which product categories contribute most to the average order value. Further analysis could identify opportunities to increase revenue through upselling, cross-selling, and product bundling.
 6. Which category has the highest average price?
+    Beauty had the highest avg price resulting at $184.06 and Electronics at $181.90, lastly Clothing at $174.29. Although Beauty has the highest price average it was still the lowest in revenue and nearly 100 units sold less than Electronics. This is proving that increasing price will not compensate for its lower sales volumn. finding a common middle ground by lowering prices down to Electronic would allow for more volumn therefore increasing revenue.
 7. Are there sales patterns by day of the week?
 8. Which category sells often but does not make the most revenue?
 9. Which category has fewer transactions but higher revenue?
