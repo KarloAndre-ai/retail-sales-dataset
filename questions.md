@@ -9,6 +9,7 @@ Questions explored:
 4. What month had the highest sales?
     The month with the highest sales was 05-2023. this was followed by 10-2023 and 12-2023 which falls closely to the biggest holidays of the years when customers are looking to shop.
 5. What is the average order value?
+    Based on total sales, the average order value was $456.00 per transaction. This establishes a baseline for customer spending behavior and provides an opportunity to investigate which product categories contribute most to the average order value. Further analysis could identify opportunities to increase revenue through upselling, cross-selling, and product bundling.
 6. Which category has the highest average price?
 7. Are there sales patterns by day of the week?
 8. Which category sells often but does not make the most revenue?

@@ -48,3 +48,7 @@ highest_month_revenue = highest_month.idxmax()
 following_months = df.groupby(df['Date'].dt.to_period('M'))['Total Amount'].sum().sort_values(ascending=False).head(5)
 print("month with the highest revenue:", highest_month_revenue)
 print("following months with highest revenue: \n", following_months)
+
+#question 5: what is the average order value?
+avg_order = df['Total Amount'].mean()
+print("average order value:", avg_order)
