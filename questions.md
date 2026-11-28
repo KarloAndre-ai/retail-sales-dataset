@@ -5,8 +5,9 @@ Questions explored:
 2. Which product category sold the most units?
     Total units sold was 2,514 and clothing was the most units sold with 894 accounting for 35% of all sold. Electronics had 849 units sold and accounting for 33.77% and lastly, Beauty with 771 units sold (30.67%).
 3. Which product category had the most transactions?
-
+    the most transactions made were in Clothing
 4. What month had the highest sales?
+    The month with the highest sales was 05-2023. this was followed by 10-2023 and 12-2023 which falls closely to the biggest holidays of the years when customers are looking to shop.
 5. What is the average order value?
 6. Which category has the highest average price?
 7. Are there sales patterns by day of the week?

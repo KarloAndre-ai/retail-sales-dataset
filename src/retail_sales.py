@@ -41,3 +41,10 @@ print("Units sold by Product Category: \n", units_sold_by_category)
 #question 3: which product category has the most transactions?
 most_transactions_category = df['Product Category'].value_counts().idxmax()
 print("product category with the most transactions:", most_transactions_category)
+
+#question 4: which month had the highest revenue?
+highest_month = df.groupby(df['Date'].dt.to_period('M'))['Total Amount'].sum()
+highest_month_revenue = highest_month.idxmax()
+following_months = df.groupby(df['Date'].dt.to_period('M'))['Total Amount'].sum().sort_values(ascending=False).head(5)
+print("month with the highest revenue:", highest_month_revenue)
+print("following months with highest revenue: \n", following_months)
