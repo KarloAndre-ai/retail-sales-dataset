@@ -15,6 +15,7 @@ Questions explored:
 7. Are there sales patterns by day of the week?
     top day for sales is Saturday performing at $78,815 and Monday at $70,250 and lastly Tuesday with $69,440. the data does not show a pattern with weekday sales vs weekend sales.
 8. Which category sells often but does not make the most revenue?
+    clothing weve noticed does 351 transactions with a quantity of 894 with a revenue of $155,580 proving that selling often does not equate to making the highest revenue. Based on other information gathered, there is opportunity for increasing prices slightly similar to electronics to make the difference in revenue although Beauty was a perfect example of increasing it too much hurt total revenue.
 9. Which category has fewer transactions but higher revenue?
 10. How does revenue compare across product categories visually?
 11. How do monthly sales trends look over time?

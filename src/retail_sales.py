@@ -60,3 +60,12 @@ print("category with the highest average price: \n", avg_price_per_category)
 #question 7 are there sales patterns by day of the week?
 day_of_week_sales = df.groupby(df['Date'].dt.day_name())['Total Amount'].sum().sort_values(ascending=False)
 print("sales patterns by day of the week: \n", day_of_week_sales)
+
+#question 8: which category sells often but does not make the most revenue?
+category_performance = df.groupby('Product Category').agg({
+    'Transaction ID': 'nunique',
+    'Quantity': 'sum',
+    'Total Amount': 'sum'
+})
+
+print("category performance: \n", category_performance)
