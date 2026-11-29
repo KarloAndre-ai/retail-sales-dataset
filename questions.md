@@ -17,6 +17,9 @@ Questions explored:
 8. Which category sells often but does not make the most revenue?
     clothing weve noticed does 351 transactions with a quantity of 894 with a revenue of $155,580 proving that selling often does not equate to making the highest revenue. Based on other information gathered, there is opportunity for increasing prices slightly similar to electronics to make the difference in revenue although Beauty was a perfect example of increasing it too much hurt total revenue.
 9. Which category has fewer transactions but higher revenue?
+    this confirms from previous information gathered, Beauty is the least transactions sold but with its higher pricing is leading with revenue per transaction, $467/transaction, by almost $10 compared to the closest category, electronics at $458/transaction.
 10. How does revenue compare across product categories visually?
+![alt text](image.png)
 11. How do monthly sales trends look over time?
+    
 12. What does the relationship between quantity sold and revenue look like?

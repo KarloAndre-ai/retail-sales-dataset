@@ -69,3 +69,16 @@ category_performance = df.groupby('Product Category').agg({
 })
 
 print("category performance: \n", category_performance)
+
+#Question 9: which category has fewer transactions but higher revenue?
+category_performance['Revenue per Transaction'] = category_performance['Total Amount'] / category_performance['Transaction ID']
+print("category performance with revenue per transaction: \n", category_performance)
+
+#question 10: how does revenue compare across categories visually?
+plt.bar(revenue_by_category.index, revenue_by_category.values)
+plt.title('Revenue by Product Category')
+plt.xlabel('Product Category')
+plt.ylabel('Revenue')
+plt.show()
+
+#question 11: how do monthly sales trends look over time?
