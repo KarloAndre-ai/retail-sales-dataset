@@ -21,5 +21,6 @@ Questions explored:
 10. How does revenue compare across product categories visually?
 ![alt text](image.png)
 11. How do monthly sales trends look over time?
-    
+    ![alt text](image.png)
 12. What does the relationship between quantity sold and revenue look like?
+    ![alt text](image.png)

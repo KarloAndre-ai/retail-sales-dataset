@@ -82,3 +82,27 @@ plt.ylabel('Revenue')
 plt.show()
 
 #question 11: how do monthly sales trends look over time?
+plt.figure(figsize=(10, 6))
+plt.plot(highest_month.index.astype(str), highest_month.values)
+plt.title('Monthly Sales Trend Over Time')
+plt.xlabel('Months')
+plt.ylabel('Revenue')
+plt.xticks(rotation=45)
+plt.grid(True)
+plt.tight_layout()
+plt.savefig('monthly_sales_trend.png', dpi=300)
+plt.close()
+
+#question 12: what does the relationship between quantity sold and revenue look like?
+plt.figure(figsize=(10, 6))
+
+plt.scatter(df['Quantity'], df['Total Amount'])
+
+plt.title('Quantity Sold vs. Revenue')
+plt.xlabel('Quantity Sold')
+plt.ylabel('Revenue')
+
+plt.grid(True)
+plt.tight_layout()
+plt.savefig('quantity_vs_revenue.png', dpi=300)
+plt.close()
