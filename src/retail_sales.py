@@ -56,3 +56,7 @@ print("average order value:", avg_order)
 #question 6: which category has the highest average price?
 avg_price_per_category = df.groupby('Product Category')['Price per Unit'].mean().sort_values(ascending=False)
 print("category with the highest average price: \n", avg_price_per_category)
+
+#question 7 are there sales patterns by day of the week?
+day_of_week_sales = df.groupby(df['Date'].dt.day_name())['Total Amount'].sum().sort_values(ascending=False)
+print("sales patterns by day of the week: \n", day_of_week_sales)

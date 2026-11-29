@@ -13,6 +13,7 @@ Questions explored:
 6. Which category has the highest average price?
     Beauty had the highest avg price resulting at $184.06 and Electronics at $181.90, lastly Clothing at $174.29. Although Beauty has the highest price average it was still the lowest in revenue and nearly 100 units sold less than Electronics. This is proving that increasing price will not compensate for its lower sales volumn. finding a common middle ground by lowering prices down to Electronic would allow for more volumn therefore increasing revenue.
 7. Are there sales patterns by day of the week?
+    top day for sales is Saturday performing at $78,815 and Monday at $70,250 and lastly Tuesday with $69,440. the data does not show a pattern with weekday sales vs weekend sales.
 8. Which category sells often but does not make the most revenue?
 9. Which category has fewer transactions but higher revenue?
 10. How does revenue compare across product categories visually?
